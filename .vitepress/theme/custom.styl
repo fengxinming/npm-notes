@@ -1,0 +1,51 @@
+.pkg
+  &-grid
+    display grid
+    grid-template-columns repeat(auto-fill, minmax(260px, 1fr))
+    gap 16px
+    margin 24px 0 /* 分类首页的卡片网格：颜色全部走 VitePress 主题变量，自动适配深/浅色 */
+
+  &-card
+    display flex
+    flex-direction column
+    gap 8px
+    padding 20px
+    border 1px solid var(--vp-c-divider)
+    border-radius 12px
+    background var(--vp-c-bg-soft)
+    text-decoration none
+    transition border-color 0.2s, transform 0.2s
+
+    &:hover
+      border-color var(--vp-c-brand-1)
+      transform translateY(-2px)
+
+    &-title
+      font-size 16px
+      font-weight 600
+      color var(--vp-c-text-1)
+
+      &::after
+        content ' →'
+        color var(--vp-c-brand-1)
+
+    &-desc
+      font-size 13px
+      line-height 1.6
+      color var(--vp-c-text-2)
+      flex 1
+
+    &-meta
+      font-size 12px
+      color var(--vp-c-brand-1)
+
+/* 首页的四块说明卡：只是展示，不是链接，所以不显示箭头、不抬起 */
+.pkg-card-static
+  cursor default
+
+  &:hover
+    border-color var(--vp-c-divider)
+    transform none
+
+  .pkg-card-title::after
+    content ''

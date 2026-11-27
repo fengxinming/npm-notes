@@ -1,0 +1,39 @@
+{
+  "name": "npm-notes",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/fengxinming/npm-notes#readme",
+  "bugs": {
+    "url": "https://github.com/fengxinming/npm-notes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fengxinming/npm-notes.git"
+  },
+  "license": "MIT",
+  "author": "Jesse Feng <fxm0016@126.com>",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "dependencies": {
+    "stylus": "^0.64.0",
+    "vitepress": "2.0.0-alpha.21",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "oxfmt": "^0.63.0",
+    "oxlint": "^1.78.0",
+    "tailwindcss": "^4.3.5"
+  }
+}
