@@ -44,7 +44,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install
       - name: Build dependencies
-        run: npm run build   # 执行构建命令（生成 dist/ 目录）
+        run: npm run docs:build   # 执行构建命令（生成 dist/ 目录）
         env:
           BASE_URL: ${{ env.base_url }}
       - name: 配置 Pages
